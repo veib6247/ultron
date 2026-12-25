@@ -1,6 +1,6 @@
-# Ultron 1.2.0
+# Ultron 1.3.0
 
-One skill for choosing when to work solo and when to call in a team. Five playbooks cover research, operations, engineering, leadership and Commander. Eighteen focused guides load on demand. The host supplies the tools. Ultron supplies the instructions.
+One skill for choosing when to work solo and when to call in a team. Five playbooks cover research, operations, engineering, leadership and Commander. Focused guides load on demand. The host supplies the tools. Ultron supplies the instructions.
 
 ## Installation
 
@@ -26,7 +26,9 @@ Start a new session. Use `/ultron` in Hermes or replace it with `$ultron` in Cod
 
 ## Local prerequisites and privacy
 
-Bring your own model, tools and approved credentials. Optional workflows need web access, GitHub tooling, Herdr, or Python helpers as applicable. Never package account state. Set `ULTRON_DATA` to an authorized directory for private deck and rules inputs or supply them when requested. No collection, policy text, history or secrets ship. Policy-specific decisions require a separately authorized source.
+Bring your own model, tools and approved credentials. Optional workflows need web access, GitHub tooling or Python helpers as applicable. Never package account state. Set `ULTRON_DATA` to an authorized directory for private deck and rules inputs or supply them when requested. No collection, policy text, history or secrets ship. Policy-specific decisions require a separately authorized source.
+
+Ultron does not require a particular terminal app. If you correct the same default on two separate, comparable tasks, it can suggest an exact guide or private preference change. It needs visible examples and asks before saving anything.
 
 ## Optional preferences
 

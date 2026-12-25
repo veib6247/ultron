@@ -51,6 +51,7 @@ class Portable(unittest.TestCase):
             self.assertNotIn('hermes-agent', name)
             body = (sync.SOURCE / name).read_text(encoding='utf8')
             self.assertNotIn('hermes-agent', body)
+            self.assertNotIn('herdr', (name + '\n' + body).casefold())
             if name.endswith('.py'):
                 self.assertNotIn('get_hermes_home', body)
 
