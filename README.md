@@ -2,20 +2,19 @@
 
 One skill for choosing when to work solo and when to call in a team. Five playbooks cover research, operations, engineering, leadership and Commander. Eighteen focused guides load on demand. The host supplies the tools. Ultron supplies the instructions.
 
-## Install from this directory
+## Installation
 
-Use Python 3.9+ (standard library). Pick **one** destination. `--dest` is the parent skills directory. No package downloads or configuration changes.
+Too lazy to install it yourself? Same. Tell your agent:
 
-```sh
-# Hermes: use the path for the intended profile on the target machine
-python3 sync.py --dest "$HOME/.hermes/skills" --apply
-# Alternatively, from an environment with the correct HERMES_HOME set
-python3 sync.py --apply
-# Codex: run from the destination project, pointing to this checkout
-python3 /path/to/ultron/sync.py --dest .agents/skills --apply
+```text
+Install Ultron from https://github.com/veib6247/ultron
 ```
 
-Start a new session. Use `/ultron` in Hermes or `$ultron` in Codex. For another host with directory-based agent skills, install to its discovery root or copy `skills/ultron/` intact. If it lacks skill discovery, instruct it to read that SKILL.md and resolve files relative to it. A host needs file access. Slash syntax and tool permissions vary.
+Your agent needs repository access and permission to write to its skills directory. [Installing by hand or updating? Read INSTALL.md](INSTALL.md). Agents: start with [AGENTS.md](AGENTS.md).
+
+## Try it
+
+Start a new session. Use `/ultron` in Hermes or replace it with `$ultron` in Codex.
 
 ```text
 /ultron route Review a Commander upgrade plan for ownership, legality and combo preservation.
