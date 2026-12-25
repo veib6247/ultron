@@ -1,0 +1,2 @@
+# Leadership
+Load `scrum-guide` for Scrum, `exec-email` for executive mail. For company policy decisions require an approved local policy source (only in an authorized environment). No policy is bundled. Without it, mark the policy conclusion blocked; never infer approval. Distinguish verified delivery status from forecasts. State impact, decision needed, owner and next update when known. Never invent dates or commitments. Draft from supplied or authorized facts only. Use `avoid-ai-writing` internally; return sendable text, not the editing audit. Drafting is not sending.
