@@ -58,10 +58,16 @@ class Portable(unittest.TestCase):
     def test_guides(self):
         refs = sync.SOURCE / 'references'
         routing = [sync.SOURCE / 'SKILL.md', *refs.glob('*.md')]
-        text = '\n'.join(p.read_text(encoding='utf8') for p in routing)
-        needed = set(re.findall(r'`([a-z][a-z-]+)`', text)) - {'route', 'solo'}
+        guide_path = re.compile(r'`(references/guides/([a-z][a-z-]+)/guide\.md)`')
+        needed = set()
+        for p in routing:
+            for number, line in enumerate(p.read_text(encoding='utf8').splitlines(), 1):
+                explicit = guide_path.findall(line)
+                needed.update(path for path, _ in explicit)
+                bare = set(re.findall(r'`([a-z][a-z-]+)`', line)) - {'route', 'solo'}
+                self.assertFalse(bare - {name for _, name in explicit}, f'{p.name}:{number}')
         guides = list(refs.glob('guides/*/guide.md'))
-        self.assertEqual(needed, {p.parent.name for p in guides})
+        self.assertEqual(needed, {p.relative_to(sync.SOURCE).as_posix() for p in guides})
         for p in guides:
             self.assertIn('name: ' + p.parent.name, p.read_text(encoding='utf8'))
         for p in sync.inventory(sync.SOURCE):
